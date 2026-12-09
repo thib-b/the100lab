@@ -3,6 +3,8 @@
 export type PastTourDate = { date: string; location: string };
 
 export const pastTourDates: PastTourDate[] = [
+  { date: "28/11/26", location: "Other Voices, Dingle, IE" },
+  { date: "19/11/26", location: "Institute of Contemporary Arts (ICA), London, UK" },
   { date: "24/10/26", location: "National Concert Hall, Dublin, IE" },
   { date: "10/10/26", location: "Spirit Store, Bold Frontiers Festival, Dundalk, IE" },
   { date: "16/05/26", location: "Love Is A Stranger Festival, Sligo, IE" },
